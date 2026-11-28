@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg viewBox="0 0 800 440" xmlns="http://www.w3.org/2000/svg">
+    <title id="hero-title">Hello, I’m Kritesh. Full-stack developer and curious AI tinkerer. I work across .NET, Azure, Angular, and React; I experiment with AI tools, agents, and local models, building projects around useful ideas.</title>
+    <rect width="800" height="440" fill="#f7f2e8" />
+    <path d="M0 60H800M0 105H800M0 150H800M0 195H800M0 240H800M0 285H800M0 330H800M0 375H800M0 420H800" stroke="#dedbd1" />
+    <path d="M46 0v440" stroke="#d7a299" stroke-width="2" />
+    <circle cx="23" cy="68" r="8" fill="#ded8ca" /><circle cx="23" cy="220" r="8" fill="#ded8ca" /><circle cx="23" cy="372" r="8" fill="#ded8ca" />
+    <text x="77" y="46" fill="#9a4d3e" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="2">FIELD NOTES / CODE + AI EXPERIMENTS</text>
+    <text x="75" y="118" fill="#243d4e" font-family="Georgia,serif" font-size="50">Hello, I’m Kritesh.</text>
+    <text x="78" y="155" fill="#a45743" font-family="monospace" font-size="17">FULL-STACK DEVELOPER  /  CURIOUS AI TINKERER</text>
+    <path d="M78 178h420" stroke="#b65e49" stroke-width="2" />
+    <text x="78" y="220" fill="#344d5c" font-family="Arial,sans-serif" font-size="26">I build practical software and explore</text>
+    <text x="78" y="250" fill="#344d5c" font-family="Arial,sans-serif" font-size="26">AI tools, agents, and local models.</text>
+    <text x="78" y="300" fill="#344d5c" font-family="Arial,sans-serif" font-size="26">Some ideas become tools; others stay</text>
+    <text x="78" y="330" fill="#344d5c" font-family="Arial,sans-serif" font-size="26">experiments. That’s part of the process.</text>
+    <text x="78" y="394" fill="#9a4d3e" font-family="monospace" font-size="15">.NET  •  AZURE  •  ANGULAR  •  REACT</text>
+    <rect x="588" y="88" width="147" height="147" rx="5" fill="#294e69" transform="rotate(8 662 161)" />
+    <circle cx="670" cy="158" r="50" fill="#efa476" />
+    <path d="M643 158h54M670 131v54" stroke="#294e69" stroke-width="4" />
+    <path d="M590 301h122" stroke="#a45743" stroke-width="2" />
+    <circle cx="590" cy="301" r="3" fill="#a45743" /><circle cx="712" cy="301" r="3" fill="#a45743" />
+    <text x="590" y="333" fill="#526b79" font-family="Georgia,serif" font-size="17" font-style="italic">make / learn / repeat</text>
+  </svg>

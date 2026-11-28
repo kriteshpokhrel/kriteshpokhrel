@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg viewBox="0 0 255 110" xmlns="http://www.w3.org/2000/svg">
+        <rect width="255" height="110" fill="#f7f2e8" />
+        <path d="M0 25H255M0 70H255M0 105H255" stroke="#dedbd1" /><path d="M45 0v110" stroke="#d7a299" stroke-width="2" />
+        <text x="62" y="34" fill="#9a4d3e" font-family="monospace" font-size="12" font-weight="bold">FIND ME / 01</text>
+        <text x="62" y="76" fill="#243d4e" font-family="Georgia,serif" font-size="25">Website</text>
+        <path d="M211 55h12v12m0-12-13 13" fill="none" stroke="#a45743" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>

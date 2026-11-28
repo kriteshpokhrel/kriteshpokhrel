@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg viewBox="0 0 800 225" xmlns="http://www.w3.org/2000/svg">
+      <rect width="800" height="225" fill="#f7f2e8" /><path d="M0 45H800M0 90H800M0 135H800M0 180H800M0 225H800" stroke="#dedbd1" /><path d="M46 0v225" stroke="#d7a299" stroke-width="2" />
+      <text x="78" y="35" fill="#a45743" font-family="monospace" font-size="17" font-weight="bold">NOTE 05 / EARLY EXPERIMENT</text>
+      <text x="77" y="82" fill="#243d4e" font-family="Georgia,serif" font-size="38">Katha Studio</text>
+      <text x="565" y="75" fill="#9a4d3e" font-family="monospace" font-size="12">VIEW</text>
+      <path d="M610 63h10v10m0-10-11 11" fill="none" stroke="#a45743" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="78" y="130" fill="#344d5c" font-family="Arial,sans-serif" font-size="28">Nepali-first experiment in agent-assisted</text>
+      <text x="78" y="175" fill="#344d5c" font-family="Arial,sans-serif" font-size="28">video workflows.</text>
+      <rect x="670" y="34" width="80" height="70" rx="4" fill="none" stroke="#294e69" stroke-width="2" /><path d="M670 52h80M687 34l11 18m15-18 11 18m15-18 11 18" stroke="#a45743" stroke-width="2" /><path d="M703 66v25l20-13z" fill="#efa476" />
+    </svg>

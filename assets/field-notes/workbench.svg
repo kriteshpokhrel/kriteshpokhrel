@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg viewBox="0 0 800 135" xmlns="http://www.w3.org/2000/svg">
+    <title id="work-title">From the workbench. A collection of practical projects and early experiments.</title>
+    <rect width="800" height="135" fill="#f7f2e8" />
+    <path d="M0 45H800M0 90H800M0 135H800" stroke="#dedbd1" /><path d="M46 0v135" stroke="#d7a299" stroke-width="2" />
+    <text x="78" y="42" fill="#9a4d3e" font-family="monospace" font-size="14" font-weight="bold" letter-spacing="2">THE WORKBENCH / SELECTED PROJECTS</text>
+    <text x="77" y="87" fill="#243d4e" font-family="Georgia,serif" font-size="29">Ideas, built and in progress.</text>
+    <text x="630" y="78" fill="#9a4d3e" font-family="monospace" font-size="13">OPEN A NOTE</text>
+    <path d="M737 66h10v10m0-10-11 11" fill="none" stroke="#a45743" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </svg>
